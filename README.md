@@ -56,3 +56,5 @@ Antes de solicitar una plaza de invitado, el navegador crea y guarda un pase; lo
 ## Publicación y operación
 
 La guía [docs/operations.md](docs/operations.md) describe instalación del esquema, correo de confirmación, SMS, despliegue en Vercel y comprobaciones antes de abrir reservas. También contiene el registro de publicación: una compilación local no acredita que la base de datos esté instalada ni que el correo, SMS o despliegue funcionen.
+
+[Referencias](REFERENCES.md) · [Fuentes](SOURCES.md) · [Verificación pendiente](GAPS.md)

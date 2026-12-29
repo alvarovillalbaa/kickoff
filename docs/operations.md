@@ -142,7 +142,7 @@ Instantánea histórica de publicación del 20 de octubre de 2026, anterior a la
 | Repositorio GitHub | [alvarovillalbaa/kickoff](https://github.com/alvarovillalbaa/kickoff), público; ID `1426175803`; rama `main`. |
 | Equipo y proyecto Vercel | Clous Team / `kickoff-football`; ID `prj_Of9uoX3b8Hb7iGa1gRpLjAimyAPi`. |
 | URL de producción | [kickoff-football-seven.vercel.app](https://kickoff-football-seven.vercel.app); despliegue `READY`; petición HEAD sin autenticación devuelve HTTP 200. |
-| Versión funcional verificada | `13dc6d9743989f50e6a22c0a58335fa3b9dfb689`, publicada en `main`; despliegue de producción `dpl_9nviJ9J1Tv2LPihi77ai7wRCxErj` en estado `READY`. Incluye las correcciones de foco y pases de invitado descritas en [la revisión de interfaz](qa/2026-10-20.md). Los cambios posteriores de documentación pueden producir nuevos commits y despliegues. |
+| Versión funcional verificada | `13dc6d9743989f50e6a22c0a58335fa3b9dfb689`, publicada en `main`; despliegue de producción `dpl_9nviJ9J1Tv2LPihi77ai7wRCxErj` en estado `READY`. Incluye las correcciones de foco y pases de invitado descritas en [la revisión de interfaz](results/2026/10-20/public-interface.md). Los cambios posteriores de documentación pueden producir nuevos commits y despliegues. |
 | Proyecto Supabase | Kickoff / `lucbdtdsofnybynjpdbp`; organización Clous; región `eu-central-1`; creación autorizada con coste cotizado de 0 USD/mes. |
 | Instalación de esquema | `supabase/schema.sql` ejecutado correctamente mediante `execute_sql`; transacción completada. SHA-256 del esquema instalado: `83c6a716f3c6f69173d41c3e8673b7552b6d118ec24c191b5b3946e986345da1`. |
 | Catálogo de datos | `public.browse()` consultado por REST anónimo con la clave publicable real; `centers`, `fields`, `slots` y `matches` devuelven `[]`. |
@@ -152,7 +152,7 @@ Instantánea histórica de publicación del 20 de octubre de 2026, anterior a la
 | Correo SMTP | El propietario indicó que lo configurará; configuración y entrega pendientes de verificar. |
 | OTP SMS | Desactivado por defecto; pendiente de proveedor y verificación. |
 | Prueba de usuarios y reservas | Pendiente; sin comprobación de alta, reserva, invitación ni concurrencia en el entorno publicado. |
-| Verificación visual | Portada de escritorio y catálogo público de campos revisados en Chrome; viewport móvil de 375 × 667 comprobado. [Evidencia y límites](qa/2026-10-20.md). Los formularios de usuarios y reservas con datos reales siguen pendientes. |
+| Verificación visual | Portada de escritorio y catálogo público de campos revisados en Chrome; viewport móvil de 375 × 667 comprobado. [Evidencia y límites](results/2026/10-20/public-interface.md). Los formularios de usuarios y reservas con datos reales siguen pendientes. |
 | Compilación y checks | Compilación inicial local correcta; cambios de `13dc6d9` compilados por Vercel y publicados en estado `READY`. `git diff --check` correcto; última auditoría de dependencias sin vulnerabilidades conocidas. La repetición local del build quedó detenida por Storage Guard. |
 
 El propietario ha indicado que configurará SMTP y las URL de autenticación en Supabase. Esa intención no acredita que ya estén configurados ni que se haya entregado un correo real. Mantener pendiente la aceptación de los recorridos de usuario hasta comprobarlos.
